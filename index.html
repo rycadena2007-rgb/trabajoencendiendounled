@@ -6,119 +6,145 @@
 
 <title>Herramientas</title>
 
+<style>
+@media screen and (max-width:600px) {
+.imagen img{
+        width:100% !important;
+        max-width:100;
+        height:auto;
+}
+
+.div_ppal{
+ width:100% !important;
+ max-width:100%
+ margin:0px auto;
+}
+.audios audio{
+ width:100% !important;
+ max-width:100%
+ margin:0px auto;  
+}  
+.videos video{
+ width:100% !important;
+ max-width:100%
+ margin:0px auto;  
+}    
+}  
+</style>  
+
 </head>
 
 <body>
 
-<div style="width:50%;background-color:#F7F3F2;margin:auto;text-align:center">
+<div class="div_ppal" style="width:50%;background-color:#F7F3F2;margin:auto;text-align:center">
 <br>
-<img src="cabezote.png"alt="cabezote" style="width:800px;height:200px;text-align:center;margin:auto">
+<img class="imagen" src="cabezote.png"alt="cabezote" style="width:800px;height:200px;text-align:center;margin:auto">
 <br>
-<img src="primera imagen.webp"alt="primera imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="primera imagen.webp"alt="primera imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <br>
 <p style="text-align:justify;padding:12px 12px">Hoy darás tus primeros pasos en el mundo de la electrónica aprendiendo a encender un LED de forma sencilla y segura. A lo largo de esta guía encontrarás explicaciones paso a paso, apoyo visual y recursos en audio para que puedas avanzar a tu propio ritmo y comprender cómo funciona un circuito básico.</p> 
 <div style="text-align: center;">
-<audio src="audio texto bienvenida.mp3" controls></audio>
+<audio class="audios" src="audio texto bienvenida.mp3" controls></audio>
 <br>
 <br>
 <details>
 <summary style="background-color:#8FF6FA;padding:12px 12px;text-align:left">Encendiendo un led</summary>
 <h2 style="color:red">¡Aprendamos!</h2>
 <br>
-<img src="primera imagen.png" alt="primera imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="primera imagen.png" alt="primera imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px">¡Hola y bienvenido! Aquí aprenderás de forma sencilla y paso a paso cómo encender un LED y entender su funcionamiento básico. ¡Comencemos!</p>
 <br>
 <div style="text-align: center;">
-<audio src="audio pagina aprendamos.mp3" controls></audio>
+<audio class="audios" src="audio pagina aprendamos.mp3" controls></audio>
 <br>
 <br>
 <details>
 <summary style="background-color:#8FF6FA;padding:12px 12px;text-align:left">Introducción</summary>
 <br>
-<img src="imagen.webp" alt="imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="imagen.webp" alt="imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px">Encender un LED no es solo un truco para ver luz; es la primera prueba real de que entiendes cómo se comporta la energía eléctrica cuando tiene límites. En el aula solemos reducir el reto a "conectar piezas hasta que alumbre", pero esa actitud mecánica oculta lo importante: qué pasa cuando ignoras la polaridad, subestimas el voltaje o confías ciegamente en un montaje sin calcular la corriente. Trabajar sin materiales físicos te obliga a mirar primero el modelo y la lógica del circuito, cuestionando qué se necesita para que la luz aparezca sin destruir el componente ni dar por sentado que todo funciona a la primera.</p>
 <div style="text-align: center;">
-<audio src="audio introduccion.mp3" controls></audio>
+<audio class="audios" src="audio introduccion.mp3" controls></audio>
 </details>
 <br>
 <details>
 <summary style="background-color:#8FF6FA;padding:12px 12px;text-align:left">Materiales</summary>
 <h2 style="color:red">Diodo LED</h2>
 <br>
-<img src="led.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="led.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px">Es un componente electrónico pequeño que emite luz cuando pasa la corriente eléctrica por él. Su función es transformar la energía eléctrica en luz, siempre que se conecte en el sentido correcto (su terminal positivo o ánodo hacia el lado positivo y el negativo o cátodo hacia el negativo).</p>
 <div style="text-align: center;">
-<audio src="audio led.mp3" controls></audio>
+<audio class="audios" src="audio led.mp3" controls></audio>
 <br>
 <h2 style="color:red">Batería de 9V</h2>
 <br>
-<img src="pila.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="pila.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px">Es una pila rectangular que almacena energía eléctrica. Su función es actuar como fuente de alimentación, entregando el voltaje necesario para que la corriente circule por el circuito.</p>
 <div style="text-align: center;">
-<audio src="audio pila.mp3" controls></audio>
+<audio class="audios" src="audio pila.mp3" controls></audio>
 <br>
 <h2 style="color:red">Resistencia</h2>
 <br>
-<img src="resistencia.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="resistencia.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px">Es un componente pequeño con franjas de colores que opone resistencia al paso de la electricidad. Su función es limitar y regular la corriente que llega al LED para evitar que se queme o se dañe.</p>
 <div style="text-align: center;">
-<audio src="audio resistencia.mp3" controls></audio>
+<audio class="audios" src="audio resistencia.mp3" controls></audio>
 <br>
 <h2 style="color:red">Protoboard</h2>
 <br>
-<img src="protoboard.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="protoboard.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px">Es una tabla plástica llena de pequeños orificios conectados internamente por filas y columnas. Su función es permitir armar y probar circuitos de forma rápida, ordenada y segura sin necesidad de soldar piezas.</p>
 <div style="text-align: center;">
-<audio src="audio protoboard.mp3" controls></audio>
+<audio class="audios" src="audio protoboard.mp3" controls></audio>
 <br>
 <h2 style="color:red">Cables de conexión (rojo y negro)</h2>
 <br>
-<img src="cables.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="cables.jpg" alt="led" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <p style="text-align:justify;padding:12px 12px">Son conductores flexibles con puntas rígidas diseñados para conectar componentes en el protoboard oa la fuente de energía. Su función es transportar la corriente eléctrica entre las piezas, usando habitualmente el rojo para el lado positivo y el negro para el negativo.</p>
 <div style="text-align: center;">
-<audio src="audio cables.mp3" controls></audio>
+<audio class="audios" src="audio cables.mp3" controls></audio>
 </details>
 <br>
 <details>
 <summary style="background-color:#8FF6FA;padding:12px 12px;text-align:left">Paso a paso</summary>
 <h2 style="color:red">Paso 1</h2>
 <br>
-<img src="paso 1.jpg" alt="paso 1" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="paso 1.jpg" alt="paso 1" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <div style="text-align: center;">
-<audio src="audio paso 1.mp3" controls></audio>
+<audio class="audios" src="audio paso 1.mp3" controls></audio>
 <br>
 <h2 style="color:red">Paso 2</h2>
 <br>
-<img src="paso 2.jpg" alt="paso 2" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="paso 2.jpg" alt="paso 2" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <div style="text-align: center;">
-<audio src="audio paso 2.mp3" controls></audio>
+<audio class="audios" src="audio paso 2.mp3" controls></audio>
 <br>
 <h2 style="color:red">Paso 3</h2>
 <br>
-<img src="paso 3.jpg" alt="paso 3" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="paso 3.jpg" alt="paso 3" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <div style="text-align: center;">
-<audio src="audio paso 3.mp3" controls></audio>
+<audio class="audios" src="audio paso 3.mp3" controls></audio>
 <br>
 <h2 style="color:red">Paso 4</h2>
 <br>
-<img src="paso 4.webp" alt="paso 4" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="paso 4.webp" alt="paso 4" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <div style="text-align: center;">
-<audio src="audio paso 4.mp3" controls></audio>
+<audio class="audios" src="audio paso 4.mp3" controls></audio>
 <br>
 <h2 style="color:red">Paso 5</h2>
 <br>
-<img src="paso 5.webp" alt="paso 5" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="paso 5.webp" alt="paso 5" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <div style="text-align: center;">
-<audio src="audio paso 5.mp3" controls></audio>
+<audio class="audios" src="audio paso 5.mp3" controls></audio>
 <br>
 <h2 style="color:red">Paso 6</h2>
 <br>
-<img src="paso 6.webp" alt="paso 6" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="paso 6.webp" alt="paso 6" style="width:300px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <div style="text-align: center;">
-<audio src="audio paso 6.mp3" controls></audio>
+<audio class="audios" src="audio paso 6.mp3" controls></audio>
 <br>
 <h2 style="color:red">Video paso a paso</h2>
-<video src="video paso a paso.mp4" controls width="640"></video>
+<video class="videos" src="video paso a paso.mp4" controls width="640"></video>
 </details>
 <br>
 <details>
@@ -142,11 +168,11 @@
 <a href="tabla.html" target="_blank" style="background-color:#8FF6FA;color:black;padding:12px 25px;border-radius:10px;display:inline-block;text-decoration:none;font-family:Comic Sans MS;font-size:18px;">Tipos de sensores</a>
 </details>
 <br>
-<img src="segunda imagen.webp"alt="segunda imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
+<img class="imagen" src="segunda imagen.webp"alt="segunda imagen" style="width:400px;height:200px;border-radius:20px;box-shadow:12px 12px 12px #8FF6FA">
 <br>
 <br>
 <div style="text-align: center;">
-<audio src="audio segunda imagen.mp3" controls></audio>
+<audio class="audios" src="audio segunda imagen.mp3" controls></audio>
 
 
 
