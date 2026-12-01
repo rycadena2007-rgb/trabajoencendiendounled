@@ -46,9 +46,15 @@
  width:100% !important;
  max-width:100% !important;
  min-width:0  !important;
- margin: auto !important; 
- display: block;
+box-sizing: border-box !important;
 }  
+   .forzar-video {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    height: auto !important;
+  }
 }  
 </style>  
 
@@ -165,8 +171,10 @@
 <div style="text-align: center;">
 <audio class="audios" src="audio paso 6.mp3" controls></audio>
 <br>
+<div class="videos">
 <h2 style="color:red">Video paso a paso</h2>
-<video class="videos" src="video paso a paso.mp4" controls width="640"></video>
+<video class="forzar-video" src="video paso a paso.mp4" controls width="640"></video>
+</div>
 </details>
 <br>
 <details>
